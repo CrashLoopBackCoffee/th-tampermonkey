@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Copy PR Title + URL
 // @description  Adds a button to GitHub PR and issue pages to copy the title and URL to clipboard
-// @version      1.3.0
+// @version      1.3.2
 // @match        https://github.com/*/pull/*
 // @match        https://github.com/*/issues/*
 // @match        https://cc-github.bmwgroup.net/*/pull/*
